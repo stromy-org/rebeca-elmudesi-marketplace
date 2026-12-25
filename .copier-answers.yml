@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier; DO NOT edit manually.
-_commit: v1.3.5
+_commit: v1.3.7
 _src_path: gh:stromy-org/claude-marketplace-template
 author_name: William Masquelier
 client_name: Rebeca Elmudesi
@@ -9,4 +9,5 @@ marketplace_name: Rebeca Elmudesi Plugin Marketplace
 marketplace_slug: rebeca-elmudesi-marketplace
 plugin_description: Self-service website and brand asset editing for Rebeca Elmudesi
     via asset-broker
+plugin_name: rebeca-elmudesi
 plugin_slug: rebeca-elmudesi-plugin
